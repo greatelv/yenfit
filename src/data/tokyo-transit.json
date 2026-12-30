@@ -1,0 +1,553 @@
+{
+  "cityId": "tokyo",
+  "cityNameKo": "도쿄·간토",
+  "lastVerifiedAt": "2026-12-30",
+  "expressFares": {
+    "skylinerDigitalOneWayJpy": 2310,
+    "skylinerDigitalRoundTripJpy": 4500,
+    "skylinerRegularOneWayJpy": 2580,
+    "keiseiAccessExpressToUenoJpy": 1240,
+    "keiseiAccessExpressToAsakusaJpy": 1290,
+    "keiseiMainLineToUenoJpy": 1030,
+    "nexForeignerRoundTripJpy": 5200,
+    "nexRegularOneWayByZone": {
+      "ginza": 3140,
+      "shinjuku": 3330,
+      "shibuya": 3330,
+      "ueno": 3300,
+      "ikebukuro": 3330,
+      "yokohama": 4480
+    },
+    "hanedaMonorailToHamamatsuchoJpy": 520,
+    "hanedaKeikyuToShinagawaJpy": 330,
+    "hanedaKeikyuToGinzaJpy": 540,
+    "hanedaKeikyuToAsakusaJpy": 580,
+    "romancecarOneWaySupplementJpy": 1200
+  },
+  "zones": [
+    {
+      "id": "nrt",
+      "nameKo": "나리타 국제공항 (NRT)",
+      "nameShort": "나리타공항",
+      "region": "airport",
+      "description": "도쿄 주력 국제선 관문 (게이세이 스카이라이너·JR N'EX 직결)",
+      "primaryNetwork": "airport-keisei"
+    },
+    {
+      "id": "hnd",
+      "nameKo": "하네다 국제공항 (HND)",
+      "nameShort": "하네다공항",
+      "region": "airport",
+      "description": "도쿄 도심 최단 국제공항 (게이큐 공항선·도쿄 모노레일 직결)",
+      "primaryNetwork": "airport-keikyu"
+    },
+    {
+      "id": "shinjuku",
+      "nameKo": "신주쿠·가부키초·교엔",
+      "nameShort": "신주쿠",
+      "region": "tokyo",
+      "description": "JR·오다큐·메트로 초대형 허브 · 하코네·가마쿠라·가와구치코 출발 관문",
+      "primaryNetwork": "jr-tokyo",
+      "popular": true
+    },
+    {
+      "id": "shibuya",
+      "nameKo": "시부야·하라주쿠·오모테산도",
+      "nameShort": "시부야",
+      "region": "tokyo",
+      "description": "시부야 스카이·스크램블 교차로·트렌드 쇼핑 중심 (JR·메트로·도큐)",
+      "primaryNetwork": "tokyo-subway",
+      "popular": true
+    },
+    {
+      "id": "ueno",
+      "nameKo": "우에노·아메요코·오카치마치",
+      "nameShort": "우에노",
+      "region": "tokyo",
+      "description": "스카이라이너 41분 직통 · 아메요코 시장·가성비 숙소 밀집 거점",
+      "primaryNetwork": "tokyo-subway",
+      "popular": true
+    },
+    {
+      "id": "ginza",
+      "nameKo": "긴자·도쿄역·마루노우치",
+      "nameShort": "긴자·도쿄역",
+      "region": "tokyo",
+      "description": "하네다 직통 28분 · 디즈니(게이요선 15분) 최단 접근 · 백화점·정숙 상권",
+      "primaryNetwork": "tokyo-subway",
+      "popular": true
+    },
+    {
+      "id": "asakusa",
+      "nameKo": "아사쿠사·스카이트리",
+      "nameShort": "아사쿠사",
+      "region": "tokyo",
+      "description": "센소지·스카이트리 전통 관광지 (긴자선·도에이 아사쿠사선 전용권)",
+      "primaryNetwork": "tokyo-subway",
+      "popular": true
+    },
+    {
+      "id": "ikebukuro",
+      "nameKo": "이케부쿠로",
+      "nameShort": "이케부쿠로",
+      "region": "tokyo",
+      "description": "선샤인시티·애니메이트 본점·서북부 교통 허브 (JR·메트로·세이부)",
+      "primaryNetwork": "jr-tokyo",
+      "popular": true
+    },
+    {
+      "id": "akihabara",
+      "nameKo": "아키하바라",
+      "nameShort": "아키하바라",
+      "region": "tokyo",
+      "description": "전자상가·피규어·서브컬처 성지 (JR 야마노테/소부선·히비야선)",
+      "primaryNetwork": "jr-tokyo",
+      "popular": true
+    },
+    {
+      "id": "odaiba",
+      "nameKo": "오다이바·도요스 (팀랩)",
+      "nameShort": "오다이바·도요스",
+      "region": "tokyo",
+      "description": "팀랩 플래닛(도요스)·건담·레인보우 브리지 (유리카모메/린카이선 — 서브웨이 패스 제외)",
+      "primaryNetwork": "yurikamome",
+      "popular": true
+    },
+    {
+      "id": "disney",
+      "nameKo": "도쿄 디즈니리조트 (마이하마)",
+      "nameShort": "디즈니리조트",
+      "region": "chiba",
+      "description": "JR 게이요선 마이하마역(치바현) · 서브웨이 티켓 & JR 도쿠나이 패스 모두 제외",
+      "primaryNetwork": "jr-suburb",
+      "popular": true
+    },
+    {
+      "id": "yokohama",
+      "nameKo": "요코하마 미나토미라이·차이나타운",
+      "nameShort": "요코하마",
+      "region": "kanagawa",
+      "description": "도큐 도요코선 시부야 직통 27분(310엔) · JR 도카이도/쇼난신주쿠선",
+      "primaryNetwork": "private-tokyo",
+      "popular": true
+    },
+    {
+      "id": "kamakura",
+      "nameKo": "가마쿠라·에노시마 (에노덴)",
+      "nameShort": "가마쿠라·에노시마",
+      "region": "kanagawa",
+      "description": "슬램덩크 건널목·대불·에노시마 (오다큐 에노시마-가마쿠라 프리패스 1,640엔 / JR 직통)",
+      "primaryNetwork": "odakyu-kamakura",
+      "popular": true
+    },
+    {
+      "id": "hakone",
+      "nameKo": "하코네 온천·아시노코",
+      "nameShort": "하코네",
+      "region": "kanagawa",
+      "description": "오다큐 신주쿠 출발 85~105분 · 등산전차·로프웨이·해적선 골든코스 (프리패스 7,100엔)",
+      "primaryNetwork": "odakyu-hakone",
+      "popular": true
+    },
+    {
+      "id": "kawaguchiko",
+      "nameKo": "가와구치코 (후지산)",
+      "nameShort": "가와구치코",
+      "region": "yamanashi",
+      "description": "후지산 대표 전망지 · 바스타 신주쿠 고속버스(2,200엔) / JR 특급 후지회유(4,130엔)",
+      "primaryNetwork": "private-tokyo",
+      "popular": true
+    }
+  ],
+  "fareEdges": [
+    { "from": "nrt", "to": "ueno", "fareJpy": 1240, "minutes": 60, "network": "airport-keisei", "note": "게이세이 액세스특급 기준 (스카이라이너 e-티켓 2,310엔·41분 별도)" },
+    { "from": "nrt", "to": "asakusa", "fareJpy": 1290, "minutes": 55, "network": "airport-keisei", "note": "게이세이 액세스특급 도에이 아사쿠사선 직통" },
+    { "from": "nrt", "to": "ginza", "fareJpy": 1460, "minutes": 68, "network": "airport-keisei", "altJrFareJpy": 1490, "note": "액세스특급 히가시긴자 직통 / 도쿄역 JR 소부쾌속 1,490엔" },
+    { "from": "nrt", "to": "shinjuku", "fareJpy": 1490, "minutes": 88, "network": "airport-keisei", "altJrFareJpy": 1690, "note": "액세스특급+닛포리 JR 환승 (N'EX 직통 82분 · 왕복할인 편도 환산 2,600엔)" },
+    { "from": "nrt", "to": "shibuya", "fareJpy": 1490, "minutes": 92, "network": "airport-keisei", "altJrFareJpy": 1690, "note": "액세스특급+JR 환승 (N'EX 직통 74분 · 왕복할인 편도 환산 2,600엔)" },
+    { "from": "nrt", "to": "ikebukuro", "fareJpy": 1460, "minutes": 82, "network": "airport-keisei", "note": "액세스특급+닛포리 야마노테선 환승" },
+    { "from": "nrt", "to": "akihabara", "fareJpy": 1420, "minutes": 72, "network": "airport-keisei", "note": "액세스특급+우에노/아사쿠사바시 환승" },
+    { "from": "nrt", "to": "yokohama", "fareJpy": 2190, "minutes": 108, "network": "airport-nex", "note": "JR 소부쾌속·요코스카선 기준 (N'EX 직통 88분)" },
+    { "from": "nrt", "to": "disney", "fareJpy": 1450, "minutes": 75, "network": "airport-keisei", "note": "전철 환승 1,450엔 (리무진버스 직행 2,300엔·65분)" },
+
+    { "from": "hnd", "to": "ginza", "fareJpy": 540, "minutes": 28, "network": "airport-keikyu", "note": "게이큐 공항선→도에이 아사쿠사선 히가시긴자 직통 (환승 0회)" },
+    { "from": "hnd", "to": "asakusa", "fareJpy": 580, "minutes": 35, "network": "airport-keikyu", "note": "게이큐 공항선→도에이 아사쿠사선 직통 (환승 0회)" },
+    { "from": "hnd", "to": "shinjuku", "fareJpy": 590, "minutes": 38, "network": "airport-keikyu", "note": "게이큐 시나가와(330엔) + JR 야마노테선(260엔)" },
+    { "from": "hnd", "to": "shibuya", "fareJpy": 540, "minutes": 32, "network": "airport-keikyu", "note": "게이큐 시나가와(330엔) + JR 야마노테선(210엔)" },
+    { "from": "hnd", "to": "ueno", "fareJpy": 540, "minutes": 35, "network": "airport-keikyu", "altJrFareJpy": 680, "note": "게이큐 시나가와+JR 우에노도쿄라인 / 모노레일+JR 680엔" },
+    { "from": "hnd", "to": "ikebukuro", "fareJpy": 640, "minutes": 44, "network": "airport-keikyu", "note": "게이큐 시나가와+JR 야마노테선" },
+    { "from": "hnd", "to": "akihabara", "fareJpy": 540, "minutes": 33, "network": "airport-keikyu", "note": "게이큐 시나가와+JR 게이힌토호쿠선" },
+    { "from": "hnd", "to": "odaiba", "fareJpy": 650, "minutes": 30, "network": "airport-monorail", "note": "도쿄 모노레일 덴노즈아일 환승 린카이선" },
+    { "from": "hnd", "to": "yokohama", "fareJpy": 370, "minutes": 24, "network": "airport-keikyu", "note": "게이큐 공항선 에어포트 급행 직통" },
+    { "from": "hnd", "to": "disney", "fareJpy": 1000, "minutes": 40, "network": "airport-keikyu", "note": "하네다 공항 리무진버스 직행 1,000엔 권장 (전철 환승 약 690엔·55분)" },
+
+    { "from": "shinjuku", "to": "shibuya", "fareJpy": 160, "minutes": 5, "network": "jr-tokyo", "altSubwayFareJpy": 180, "note": "JR 야마노테선 5분 (도쿄메트로 후쿠토신선 180엔·7분)" },
+    { "from": "shinjuku", "to": "ueno", "fareJpy": 210, "minutes": 25, "network": "jr-tokyo", "altSubwayFareJpy": 210, "note": "JR 야마노테선 직통 / 도에이 오에도선 210엔" },
+    { "from": "shinjuku", "to": "ginza", "fareJpy": 210, "minutes": 16, "network": "tokyo-subway", "altJrFareJpy": 260, "note": "도쿄메트로 마루노우치선 직통 (2026 JR 도쿄역 260엔)" },
+    { "from": "shinjuku", "to": "asakusa", "fareJpy": 280, "minutes": 28, "network": "tokyo-subway", "note": "도에이 신주쿠선→아사쿠사선 / 도쿄메트로 환승" },
+    { "from": "shinjuku", "to": "ikebukuro", "fareJpy": 170, "minutes": 5, "network": "jr-tokyo", "altSubwayFareJpy": 180, "note": "JR 야마노테/사이쿄선 5분 (메트로 후쿠토신선 180엔)" },
+    { "from": "shinjuku", "to": "akihabara", "fareJpy": 180, "minutes": 14, "network": "jr-tokyo", "altSubwayFareJpy": 220, "note": "JR 주오·소부선 직통 14분" },
+    { "from": "shinjuku", "to": "odaiba", "fareJpy": 520, "minutes": 32, "network": "yurikamome", "note": "JR 사이쿄선→린카이선 도쿄텔레포트 직통 / 신바시 경유 유리카모메" },
+    { "from": "shinjuku", "to": "disney", "fareJpy": 420, "minutes": 42, "network": "jr-suburb", "note": "JR 주오선(도쿄역 환승)→게이요선 마이하마 (23구 외 · 패스 제외)" },
+    { "from": "shinjuku", "to": "yokohama", "fareJpy": 610, "minutes": 32, "network": "jr-suburb", "note": "JR 쇼난신주쿠라인 직통 (2026.03 개정 610엔)" },
+    { "from": "shinjuku", "to": "kamakura", "fareJpy": 1100, "minutes": 56, "network": "odakyu-kamakura", "altJrFareJpy": 1040, "note": "오다큐+에노덴 편도 합산 기준 (JR 직통 1,040엔+에노덴 별도 · 프리패스 1,640엔 유리)" },
+    { "from": "shinjuku", "to": "hakone", "fareJpy": 4170, "minutes": 105, "network": "odakyu-hakone", "note": "오다큐선(1,270엔)+하코네 골든코스(등산열차·케이블카·로프웨이·해적선·버스) 왕복 8,340엔의 1/2 기준" },
+    { "from": "shinjuku", "to": "kawaguchiko", "fareJpy": 2200, "minutes": 115, "network": "private-tokyo", "altJrFareJpy": 4130, "note": "바스타 신주쿠 고속버스 2,200엔 기준 (JR 특급 후지회유 4,130엔·114분)" },
+
+    { "from": "ueno", "to": "shibuya", "fareJpy": 210, "minutes": 29, "network": "tokyo-subway", "altJrFareJpy": 210, "note": "도쿄메트로 긴자선 직통 / JR 야마노테선" },
+    { "from": "ueno", "to": "ginza", "fareJpy": 180, "minutes": 12, "network": "tokyo-subway", "altJrFareJpy": 170, "note": "도쿄메트로 긴자선 직통 12분" },
+    { "from": "ueno", "to": "asakusa", "fareJpy": 180, "minutes": 5, "network": "tokyo-subway", "note": "도쿄메트로 긴자선 3정거장 직통 5분" },
+    { "from": "ueno", "to": "ikebukuro", "fareJpy": 180, "minutes": 17, "network": "jr-tokyo", "altSubwayFareJpy": 210, "note": "JR 야마노테선 직통 17분" },
+    { "from": "ueno", "to": "akihabara", "fareJpy": 160, "minutes": 4, "network": "jr-tokyo", "altSubwayFareJpy": 180, "note": "JR 야마노테/게이힌토호쿠선 2정거장 4분" },
+    { "from": "ueno", "to": "odaiba", "fareJpy": 510, "minutes": 32, "network": "yurikamome", "note": "긴자선 신바시(180엔) + 유리카모메 다이바(330엔)" },
+    { "from": "ueno", "to": "disney", "fareJpy": 390, "minutes": 34, "network": "jr-suburb", "note": "JR 우에노도쿄라인→도쿄역 환승→게이요선 마이하마" },
+    { "from": "ueno", "to": "yokohama", "fareJpy": 610, "minutes": 36, "network": "jr-suburb", "note": "JR 우에노도쿄라인 직통 36분" },
+    { "from": "ueno", "to": "kamakura", "fareJpy": 1040, "minutes": 62, "network": "jr-suburb", "note": "JR 우에노도쿄라인+요코스카선 (에노덴 별도)" },
+    { "from": "ueno", "to": "hakone", "fareJpy": 4380, "minutes": 130, "network": "odakyu-hakone", "note": "우에노→신주쿠(210엔)+하코네 골든코스 1/2 합산 기준" },
+    { "from": "ueno", "to": "kawaguchiko", "fareJpy": 2360, "minutes": 135, "network": "private-tokyo", "note": "도쿄역/신주쿠 경유 고속버스 환승 기준" },
+
+    { "from": "ginza", "to": "shibuya", "fareJpy": 210, "minutes": 16, "network": "tokyo-subway", "note": "도쿄메트로 긴자선 직통 16분" },
+    { "from": "ginza", "to": "asakusa", "fareJpy": 180, "minutes": 16, "network": "tokyo-subway", "note": "도쿄메트로 긴자선 / 도에이 아사쿠사선 직통" },
+    { "from": "ginza", "to": "ikebukuro", "fareJpy": 210, "minutes": 19, "network": "tokyo-subway", "note": "도쿄메트로 마루노우치선 직통 19분" },
+    { "from": "ginza", "to": "akihabara", "fareJpy": 180, "minutes": 11, "network": "tokyo-subway", "altJrFareJpy": 160, "note": "도쿄메트로 히비야선 직통 (도쿄역 JR 160엔)" },
+    { "from": "ginza", "to": "odaiba", "fareJpy": 330, "minutes": 18, "network": "yurikamome", "note": "신바시→유리카모메 다이바 330엔 (팀랩 도요스역은 유라쿠초선 180엔)" },
+    { "from": "ginza", "to": "disney", "fareJpy": 230, "minutes": 18, "network": "jr-suburb", "note": "도쿄역 JR 게이요선 마이하마 직통 15분 (도쿄 최단 디즈니 접근)" },
+    { "from": "ginza", "to": "yokohama", "fareJpy": 480, "minutes": 27, "network": "jr-suburb", "note": "도쿄역 JR 도카이도선 직통 27분" },
+    { "from": "ginza", "to": "kamakura", "fareJpy": 1040, "minutes": 57, "network": "jr-suburb", "note": "도쿄역 JR 요코스카선 직통 57분" },
+    { "from": "ginza", "to": "hakone", "fareJpy": 4380, "minutes": 122, "network": "odakyu-hakone", "note": "긴자→신주쿠(210엔)+하코네 골든코스 1/2 합산 기준" },
+    { "from": "ginza", "to": "kawaguchiko", "fareJpy": 2100, "minutes": 125, "network": "private-tokyo", "note": "도쿄역 야에스 남구 직행 고속버스 2,100엔 기준" },
+
+    { "from": "shibuya", "to": "asakusa", "fareJpy": 260, "minutes": 33, "network": "tokyo-subway", "note": "도쿄메트로 긴자선 직통 33분 (환승 0회)" },
+    { "from": "shibuya", "to": "ikebukuro", "fareJpy": 180, "minutes": 11, "network": "jr-tokyo", "altSubwayFareJpy": 210, "note": "JR 사이쿄/쇼난신주쿠라인 11분 (메트로 후쿠토신선 210엔)" },
+    { "from": "shibuya", "to": "akihabara", "fareJpy": 210, "minutes": 26, "network": "jr-tokyo", "altSubwayFareJpy": 210, "note": "JR 야마노테선 / 도쿄메트로 긴자선 환승" },
+    { "from": "shibuya", "to": "odaiba", "fareJpy": 440, "minutes": 25, "network": "yurikamome", "note": "JR 사이쿄선→린카이선 도쿄텔레포트 직통" },
+    { "from": "shibuya", "to": "disney", "fareJpy": 420, "minutes": 44, "network": "jr-suburb", "note": "신키바 경유 린카이선→JR 게이요선 또는 도쿄역 환승" },
+    { "from": "shibuya", "to": "yokohama", "fareJpy": 310, "minutes": 27, "network": "private-tokyo", "altJrFareJpy": 480, "note": "도큐 도요코선 특급 직통 27분·310엔 (JR 대비 170엔 절약)" },
+    { "from": "shibuya", "to": "kamakura", "fareJpy": 1100, "minutes": 52, "network": "odakyu-kamakura", "altJrFareJpy": 1040, "note": "JR 쇼난신주쿠라인 직통 52분 / 신주쿠 경유 오다큐 프리패스 활용 가능" },
+    { "from": "shibuya", "to": "hakone", "fareJpy": 4330, "minutes": 112, "network": "odakyu-hakone", "note": "시부야→신주쿠(160엔)+하코네 골든코스 1/2 합산 기준" },
+    { "from": "shibuya", "to": "kawaguchiko", "fareJpy": 2200, "minutes": 120, "network": "private-tokyo", "note": "시부야 마크시티 직행 고속버스 2,200엔 기준" },
+
+    { "from": "asakusa", "to": "akihabara", "fareJpy": 180, "minutes": 12, "network": "tokyo-subway", "note": "도에이 아사쿠사선/긴자선 환승" },
+    { "from": "asakusa", "to": "ikebukuro", "fareJpy": 260, "minutes": 25, "network": "tokyo-subway", "note": "긴자선→마루노우치선 환승" },
+    { "from": "asakusa", "to": "odaiba", "fareJpy": 510, "minutes": 35, "network": "yurikamome", "note": "도에이 아사쿠사선 신바시→유리카모메" },
+    { "from": "asakusa", "to": "disney", "fareJpy": 410, "minutes": 40, "network": "jr-suburb", "note": "도에이 아사쿠사선→JR 게이요선 환승" },
+    { "from": "akihabara", "to": "ikebukuro", "fareJpy": 180, "minutes": 20, "network": "jr-tokyo", "note": "JR 야마노테선" },
+    { "from": "akihabara", "to": "odaiba", "fareJpy": 490, "minutes": 28, "network": "yurikamome", "note": "JR 신바시→유리카모메" },
+    { "from": "akihabara", "to": "disney", "fareJpy": 390, "minutes": 30, "network": "jr-suburb", "note": "JR 도쿄역 환승→게이요선 마이하마" },
+    { "from": "ikebukuro", "to": "odaiba", "fareJpy": 570, "minutes": 38, "network": "yurikamome", "note": "JR 사이쿄선→린카이선 도쿄텔레포트 직통" },
+    { "from": "ikebukuro", "to": "disney", "fareJpy": 420, "minutes": 42, "network": "jr-suburb", "note": "도쿄메트로 유라쿠초선 신키바→JR 게이요선 마이하마" },
+    { "from": "odaiba", "to": "disney", "fareJpy": 430, "minutes": 26, "network": "jr-suburb", "note": "린카이선 신키바→JR 게이요선 마이하마 (오다이바+디즈니 최단 연결)" },
+    { "from": "yokohama", "to": "kamakura", "fareJpy": 370, "minutes": 25, "network": "jr-suburb", "note": "JR 요코스카선 직통 25분 (요코하마+가마쿠라 병행 최적)" },
+    { "from": "hakone", "to": "kawaguchiko", "fareJpy": 2500, "minutes": 110, "network": "private-tokyo", "note": "고텐바 경유 후지큐·오다큐 고속버스 환승" }
+  ],
+  "attractions": [
+    {
+      "id": "shibuya-sky",
+      "nameKo": "시부야 스카이 (SHIBUYA SKY)",
+      "zoneId": "shibuya",
+      "regularPriceJpy": 3400,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-shibuya-sky",
+      "note": "15시 이후 일몰·야경 사전예매 3,400엔 / 15시 이전 주간 2,700엔 (현장 +300엔 · 2주 전 오픈런 필수)"
+    },
+    {
+      "id": "tokyo-skytree",
+      "nameKo": "도쿄 스카이트리 덴보 데크 (350m)",
+      "zoneId": "asakusa",
+      "regularPriceJpy": 2400,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-tokyo-skytree",
+      "note": "날짜별 변동가 사전 1,800~3,600엔 (평균 2,400엔 · 450m 회랑 세트 3,000~4,800엔 · 현장 +500엔)"
+    },
+    {
+      "id": "teamlab-planets",
+      "nameKo": "팀랩 플래닛 도쿄 (도요스)",
+      "zoneId": "odaiba",
+      "regularPriceJpy": 4200,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-teamlab",
+      "note": "2025 신관 확장 후 변동가 3,800~4,800엔 (평균 4,200엔 · 현장 발권 불가, 100% 사전 예매)"
+    },
+    {
+      "id": "tokyo-tower",
+      "nameKo": "도쿄타워 메인 데크 (150m)",
+      "zoneId": "ginza",
+      "regularPriceJpy": 1500,
+      "includedInAmazingPass": false,
+      "note": "2026 정가 1,500엔 (탑 데크 투어 사전 3,300엔 · 아카바네바시역 도보 5분)"
+    },
+    {
+      "id": "disneyland-1day",
+      "nameKo": "도쿄 디즈니랜드 1일 패스포트",
+      "zoneId": "disney",
+      "regularPriceJpy": 10900,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-tokyo-disney",
+      "note": "2026.10 개정 변동가 8,900~12,400엔 (주말·성수기 평균 10,900엔 · 현장 매표소 없음 · 모든 교통패스 제외)"
+    },
+    {
+      "id": "disneysea-1day",
+      "nameKo": "도쿄 디즈니씨 1일 패스포트",
+      "zoneId": "disney",
+      "regularPriceJpy": 10900,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-tokyo-disney",
+      "note": "판타지 스프링스 포함 변동가 8,900~12,400엔 (평균 10,900엔 · 100% 사전 예매 · 모든 교통패스 제외)"
+    },
+    {
+      "id": "teamlab-borderless",
+      "nameKo": "팀랩 보더리스 (아자부다이 힐즈)",
+      "zoneId": "ginza",
+      "regularPriceJpy": 3800,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-teamlab",
+      "note": "변동가 사전 3,400~4,400엔 (평균 3,800엔 · 현장 +200엔 · 가미야초역 직결)"
+    }
+  ],
+  "passes": [
+    {
+      "id": "tokyo-subway-24h",
+      "nameKo": "도쿄 서브웨이 티켓 24시간권 (2026 개정가)",
+      "shortName": "서브웨이 24시간",
+      "priceJpy": 1000,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["tokyo-subway"],
+      "excludedNetworks": [
+        "jr-tokyo",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-hakone",
+        "odakyu-kamakura",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "tokyo",
+      "affiliateRefId": "klook-tokyo-subway-24",
+      "pros": [
+        "도쿄메트로 9개 + 도에이 지하철 4개(총 13개 노선) 첫 개시 시점부터 24시간 무제한",
+        "아사쿠사·우에노·긴자·시부야·신주쿠 등 도심 핵심을 하루 5~6회 이상 탈 때 유리"
+      ],
+      "caveat": "2026.03.14부로 800엔→1,000엔 인상되었습니다. JR 야마노테선·디즈니(게이요선)·유리카모메(오다이바)·사철은 제외됩니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tokyo-subway-48h",
+      "nameKo": "도쿄 서브웨이 티켓 48시간권 (2026 개정가)",
+      "shortName": "서브웨이 48시간",
+      "priceJpy": 1500,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["tokyo-subway"],
+      "excludedNetworks": [
+        "jr-tokyo",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-hakone",
+        "odakyu-kamakura",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "tokyo",
+      "affiliateRefId": "klook-tokyo-subway-48",
+      "pros": [
+        "1일 환산 750엔으로 24시간권 대비 가성비 대폭 상승 (하루 지하철 4회면 본전)",
+        "이틀 연속 시내 관광·쇼핑 집중 일정에 최적"
+      ],
+      "caveat": "2026.03.14부로 1,200엔→1,500엔 인상. JR선·유리카모메·디즈니·근교 일정이 낀 날에는 효율이 떨어집니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "tokyo-subway-72h",
+      "nameKo": "도쿄 서브웨이 티켓 72시간권 (2026 개정가)",
+      "shortName": "서브웨이 72시간",
+      "priceJpy": 2000,
+      "validDays": 3,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["tokyo-subway"],
+      "excludedNetworks": [
+        "jr-tokyo",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-hakone",
+        "odakyu-kamakura",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "tokyo",
+      "affiliateRefId": "klook-tokyo-subway-72",
+      "pros": [
+        "1일 환산 667엔 — 도쿄 시내 지하철 13개 노선을 3일 내내 하루 3~4회만 타도 본전",
+        "스카이라이너 왕복/편도 콤보 구매 시 추가 할인 혜택"
+      ],
+      "caveat": "2026.03.14부로 1,500엔→2,000엔 인상. JR 야마노테선·마이하마(디즈니)·오다이바 유리카모메·요코하마/하코네 제외.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-tokunai-1d",
+      "nameKo": "JR 도쿠나이 패스 1일권 (도쿄 23구 JR 무제한)",
+      "shortName": "JR 도쿠나이 1일",
+      "priceJpy": 870,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr-tokyo"],
+      "excludedNetworks": [
+        "tokyo-subway",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-hakone",
+        "odakyu-kamakura",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "tokyo",
+      "affiliateRefId": "info-jr-tokunai",
+      "pros": [
+        "2026 JR 야마노테선 요금 인상 후(기본 160엔·도쿄↔신주쿠 260엔) JR 5~6회 탑승 시 본전",
+        "신주쿠·시부야·하라주쿠·이케부쿠로·아키하바라·우에노 야마노테선 위주 일정에 유리"
+      ],
+      "caveat": "2026.03.14부로 760엔→870엔 인상. 도쿄메트로/도에이 지하철·아사쿠사·유리카모메·디즈니 마이하마역(치바현) 모두 제외!",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "hakone-freepass-2d",
+      "nameKo": "오다큐 하코네 프리패스 2일권 (신주쿠 출발)",
+      "shortName": "하코네 프리패스 2일",
+      "priceJpy": 7100,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["odakyu-hakone"],
+      "excludedNetworks": [
+        "tokyo-subway",
+        "jr-tokyo",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-kamakura",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kanto",
+      "affiliateRefId": "klook-hakone-freepass",
+      "pros": [
+        "오다큐 신주쿠↔오다와라 왕복 + 하코네 8대 교통수단(등산열차·케이블카·로프웨이·해적선·등산버스) 2일 무제한",
+        "2025.10 단품 인상 후 골든코스 1회만 돌아도 단품 합계 8,340엔 대비 최소 1,240엔 이상 즉시 절약"
+      ],
+      "caveat": "2025.10부로 6,100엔→7,100엔 인상. 오다큐 로망스카 지정석 특급권(편도 +1,200엔)과 이즈하코네 버스는 제외됩니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "enoshima-kamakura-1d",
+      "nameKo": "오다큐 에노시마-가마쿠라 프리패스 1일권 (신주쿠 출발)",
+      "shortName": "에노시마-가마쿠라 1일",
+      "priceJpy": 1640,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["odakyu-kamakura"],
+      "excludedNetworks": [
+        "tokyo-subway",
+        "jr-tokyo",
+        "jr-suburb",
+        "yurikamome",
+        "private-tokyo",
+        "odakyu-hakone",
+        "airport-keisei",
+        "airport-nex",
+        "airport-keikyu",
+        "airport-monorail"
+      ],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kanto",
+      "affiliateRefId": "klook-enoshima-kamakura",
+      "pros": [
+        "신주쿠↔후지사와 오다큐 왕복 + 에노덴(에노시마 전철) 전 구간 1일 무제한",
+        "JR 쇼난신주쿠 왕복(2,080엔)+에노덴 1일권(800엔)=2,880엔 대비 1,240엔 압도적 절약"
+      ],
+      "caveat": "JR 쇼난신주쿠라인·요코스카선은 이용 불가하며 오다큐선 전용입니다. 로망스카 이용 시 특급권 별도.",
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "presets": [
+    {
+      "id": "tokyo-classic-4d",
+      "title": "3박4일 첫 도쿄 정석",
+      "subtitle": "신주쿠 숙소 · 시부야스카이 · 아사쿠사 · 오다이바 팀랩",
+      "days": 4,
+      "baseZoneId": "shinjuku",
+      "airportMode": "nex",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 신주쿠·시부야 스카이", "spots": ["shibuya"], "attractions": ["shibuya-sky"] },
+        { "day": 2, "label": "아사쿠사·우에노·아키하바라", "spots": ["asakusa", "ueno", "akihabara"], "attractions": ["tokyo-skytree"] },
+        { "day": 3, "label": "긴자·도쿄타워·오다이바 팀랩", "spots": ["ginza", "odaiba"], "attractions": ["teamlab-planets", "tokyo-tower"] },
+        { "day": 4, "label": "이케부쿠로 쇼핑 & 출국", "spots": ["ikebukuro"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "tokyo-disney-kamakura-4d",
+      "title": "3박4일 도쿄+디즈니+가마쿠라",
+      "subtitle": "긴자 숙소 · 디즈니랜드 종일 · 슬램덩크 가마쿠라",
+      "days": 4,
+      "baseZoneId": "ginza",
+      "airportMode": "skyliner",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 긴자·시부야 야경", "spots": ["shibuya"], "attractions": ["shibuya-sky"] },
+        { "day": 2, "label": "도쿄 디즈니랜드 종일", "spots": ["disney"], "attractions": ["disneyland-1day"] },
+        { "day": 3, "label": "가마쿠라·에노시마 당일치기", "spots": ["kamakura"], "attractions": [] },
+        { "day": 4, "label": "아사쿠사·우에노 쇼핑 & 출국", "spots": ["asakusa", "ueno"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "tokyo-hakone-5d",
+      "title": "4박5일 도쿄+하코네 온천",
+      "subtitle": "신주쿠 숙소 · 하코네 1박2일 골든코스 · 시내 핵심",
+      "days": 5,
+      "baseZoneId": "shinjuku",
+      "airportMode": "nex",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 신주쿠·시부야", "spots": ["shibuya"], "attractions": ["shibuya-sky"] },
+        { "day": 2, "label": "하코네 골든코스 1일차 (로프웨이·해적선)", "spots": ["hakone"], "attractions": [] },
+        { "day": 3, "label": "하코네 온천·미술관 & 신주쿠 복귀", "spots": ["hakone"], "attractions": [] },
+        { "day": 4, "label": "아사쿠사·긴자·오다이바 팀랩", "spots": ["asakusa", "ginza", "odaiba"], "attractions": ["teamlab-planets"] },
+        { "day": 5, "label": "우에노 아메요코 쇼핑 & 출국", "spots": ["ueno"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "tokyo-shopping-foodie-3d",
+      "title": "2박3일 도쿄 쇼핑·미식",
+      "subtitle": "우에노 숙소 · 스카이라이너 41분 · 긴자·시부야·아사쿠사",
+      "days": 3,
+      "baseZoneId": "ueno",
+      "airportMode": "skyliner",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 아사쿠사·아키하바라 미식", "spots": ["asakusa", "akihabara"], "attractions": [] },
+        { "day": 2, "label": "긴자·시부야·신주쿠 풀쇼핑", "spots": ["ginza", "shibuya", "shinjuku"], "attractions": ["shibuya-sky"] },
+        { "day": 3, "label": "우에노 아메요코·돈키호테 & 출국", "spots": ["ueno"], "attractions": [] }
+      ]
+    }
+  ]
+}

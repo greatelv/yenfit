@@ -1,0 +1,496 @@
+{
+  "cityId": "osaka",
+  "cityNameKo": "오사카·간사이",
+  "lastVerifiedAt": "2026-12-30",
+  "expressFares": {
+    "rapitDigitalOneWayJpy": 1410,
+    "rapitRegularOneWayJpy": 1670,
+    "rapitExpressSurchargeJpy": 700,
+    "harukaOneWayByZone": {
+      "tennoji": 1600,
+      "namba": 1900,
+      "umeda": 1900,
+      "kyoto": 2700
+    },
+    "harukaRegularOneWayByZone": {
+      "tennoji": 2300,
+      "namba": 2600,
+      "umeda": 2600,
+      "kyoto": 3400
+    },
+    "nankaiLocalKixToNambaJpy": 970
+  },
+  "zones": [
+    {
+      "id": "kix",
+      "nameKo": "간사이 국제공항 (KIX)",
+      "nameShort": "간사이공항",
+      "region": "airport",
+      "description": "오사카·교토 입출국 관문 (난카이·JR 직결)",
+      "primaryNetwork": "airport-nankai"
+    },
+    {
+      "id": "namba",
+      "nameKo": "난바·도톤보리·신사이바시",
+      "nameShort": "난바·도톤보리",
+      "region": "osaka",
+      "description": "오사카 대표 먹방·쇼핑 중심지 (난카이·메트로·긴테쓰)",
+      "primaryNetwork": "osaka-metro",
+      "popular": true
+    },
+    {
+      "id": "umeda",
+      "nameKo": "우메다·오사카역",
+      "nameShort": "우메다",
+      "region": "osaka",
+      "description": "교토·고베·USJ 환승 허브 & 백화점 상권 (JR·한큐·한신·메트로)",
+      "primaryNetwork": "osaka-metro",
+      "popular": true
+    },
+    {
+      "id": "tennoji",
+      "nameKo": "텐노지·신세카이",
+      "nameShort": "텐노지",
+      "region": "osaka",
+      "description": "하루카 최단 도착·하루카스 300·가성비 숙소 밀집 (JR·메트로)",
+      "primaryNetwork": "osaka-metro",
+      "popular": true
+    },
+    {
+      "id": "usj",
+      "nameKo": "유니버설 스튜디오 재팬 (USJ)",
+      "nameShort": "USJ",
+      "region": "osaka",
+      "description": "JR 유메사키선 전용 접근 (주유패스·사철패스 제외)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "osaka-castle",
+      "nameKo": "오사카성·모리노미야",
+      "nameShort": "오사카성",
+      "region": "osaka",
+      "description": "오사카 대표 역사 명소 (오사카메트로·JR 순환선)",
+      "primaryNetwork": "osaka-metro",
+      "popular": true
+    },
+    {
+      "id": "kaiyukan",
+      "nameKo": "가이유칸·덴포잔",
+      "nameShort": "덴포잔·가이유칸",
+      "region": "osaka",
+      "description": "오사카항 수족관·산타마리아 크루즈 (메트로 주오선)",
+      "primaryNetwork": "osaka-metro",
+      "popular": true
+    },
+    {
+      "id": "shin-osaka",
+      "nameKo": "신오사카역",
+      "nameShort": "신오사카",
+      "region": "osaka",
+      "description": "신칸센·하루카 정차 허브 (JR·메트로 미도스지선)",
+      "primaryNetwork": "osaka-metro"
+    },
+    {
+      "id": "rinku",
+      "nameKo": "린쿠 프리미엄 아울렛",
+      "nameShort": "린쿠아울렛",
+      "region": "osaka",
+      "description": "간사이공항 1정거장 앞 대형 아울렛 (난카이·JR)",
+      "primaryNetwork": "private-kansai"
+    },
+    {
+      "id": "kyoto",
+      "nameKo": "교토역",
+      "nameShort": "교토역",
+      "region": "kyoto",
+      "description": "후시미이나리·하루카·JR 교토선 관문",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "gion",
+      "nameKo": "교토 기온·가와라마치·청수사",
+      "nameShort": "기온·청수사",
+      "region": "kyoto",
+      "description": "한큐·게이한 사철 직결 교토 핵심 관광 구역",
+      "primaryNetwork": "private-kansai",
+      "popular": true
+    },
+    {
+      "id": "arashiyama",
+      "nameKo": "교토 아라시야마",
+      "nameShort": "아라시야마",
+      "region": "kyoto",
+      "description": "대나무숲·도게츠교 (한큐·JR 산인선)",
+      "primaryNetwork": "private-kansai",
+      "popular": true
+    },
+    {
+      "id": "nara",
+      "nameKo": "나라 사슴공원",
+      "nameShort": "나라",
+      "region": "nara",
+      "description": "긴테쓰 나라선 난바 직통 40분 · JR 야마토지선",
+      "primaryNetwork": "private-kansai",
+      "popular": true
+    },
+    {
+      "id": "kobe",
+      "nameKo": "고베 산노미야·하버랜드",
+      "nameShort": "고베",
+      "region": "kobe",
+      "description": "한신(난바 직통)·한큐(우메다 직통)·JR 고베선",
+      "primaryNetwork": "private-kansai",
+      "popular": true
+    },
+    {
+      "id": "himeji",
+      "nameKo": "히메지성",
+      "nameShort": "히메지",
+      "region": "himeji",
+      "description": "JR 신쾌속 우메다 63분 · 산요전철(사철)",
+      "primaryNetwork": "jr"
+    }
+  ],
+  "fareEdges": [
+    { "from": "kix", "to": "namba", "fareJpy": 970, "minutes": 44, "network": "airport-nankai", "note": "난카이 공항급행 기준 (라피트 별도)" },
+    { "from": "kix", "to": "umeda", "fareJpy": 1210, "minutes": 65, "network": "airport-jr", "note": "JR 간쿠쾌속 기준" },
+    { "from": "kix", "to": "tennoji", "fareJpy": 1080, "minutes": 50, "network": "airport-jr", "note": "JR 간쿠쾌속 기준" },
+    { "from": "kix", "to": "kyoto", "fareJpy": 1910, "minutes": 105, "network": "airport-jr", "note": "JR 보통/쾌속 환승 기준" },
+    { "from": "kix", "to": "rinku", "fareJpy": 370, "minutes": 6, "network": "airport-nankai" },
+
+    { "from": "namba", "to": "umeda", "fareJpy": 240, "minutes": 9, "network": "osaka-metro" },
+    { "from": "namba", "to": "tennoji", "fareJpy": 240, "minutes": 7, "network": "osaka-metro" },
+    { "from": "namba", "to": "usj", "fareJpy": 420, "minutes": 26, "network": "jr", "note": "한신/JR 환승 포함" },
+    { "from": "namba", "to": "osaka-castle", "fareJpy": 240, "minutes": 18, "network": "osaka-metro" },
+    { "from": "namba", "to": "kaiyukan", "fareJpy": 290, "minutes": 24, "network": "osaka-metro" },
+    { "from": "namba", "to": "shin-osaka", "fareJpy": 290, "minutes": 16, "network": "osaka-metro" },
+    { "from": "namba", "to": "rinku", "fareJpy": 780, "minutes": 38, "network": "private-kansai" },
+    { "from": "namba", "to": "kyoto", "fareJpy": 820, "minutes": 50, "network": "jr", "note": "메트로+JR 신쾌속" },
+    { "from": "namba", "to": "gion", "fareJpy": 650, "minutes": 56, "network": "private-kansai", "note": "메트로+게이한/한큐" },
+    { "from": "namba", "to": "arashiyama", "fareJpy": 650, "minutes": 64, "network": "private-kansai" },
+    { "from": "namba", "to": "nara", "fareJpy": 680, "minutes": 40, "network": "private-kansai", "altJrFareJpy": 580, "note": "긴테쓰 난바 직통" },
+    { "from": "namba", "to": "kobe", "fareJpy": 420, "minutes": 42, "network": "private-kansai", "altJrFareJpy": 660, "note": "한신 난바선 직통" },
+    { "from": "namba", "to": "himeji", "fareJpy": 1760, "minutes": 85, "network": "jr" },
+
+    { "from": "umeda", "to": "tennoji", "fareJpy": 290, "minutes": 16, "network": "osaka-metro", "altJrFareJpy": 210 },
+    { "from": "umeda", "to": "usj", "fareJpy": 190, "minutes": 12, "network": "jr", "note": "JR 유메사키선 직통" },
+    { "from": "umeda", "to": "osaka-castle", "fareJpy": 240, "minutes": 15, "network": "osaka-metro", "altJrFareJpy": 170 },
+    { "from": "umeda", "to": "kaiyukan", "fareJpy": 290, "minutes": 25, "network": "osaka-metro" },
+    { "from": "umeda", "to": "shin-osaka", "fareJpy": 240, "minutes": 6, "network": "osaka-metro", "altJrFareJpy": 170 },
+    { "from": "umeda", "to": "rinku", "fareJpy": 1020, "minutes": 56, "network": "private-kansai" },
+    { "from": "umeda", "to": "kyoto", "fareJpy": 580, "minutes": 29, "network": "jr", "note": "JR 교토선 신쾌속" },
+    { "from": "umeda", "to": "gion", "fareJpy": 410, "minutes": 43, "network": "private-kansai", "note": "한큐 교토선 특급 직통" },
+    { "from": "umeda", "to": "arashiyama", "fareJpy": 410, "minutes": 50, "network": "private-kansai", "note": "한큐 가쓰라 환승" },
+    { "from": "umeda", "to": "nara", "fareJpy": 820, "minutes": 55, "network": "jr", "note": "JR 야마토지 쾌속" },
+    { "from": "umeda", "to": "kobe", "fareJpy": 330, "minutes": 28, "network": "private-kansai", "altJrFareJpy": 420, "note": "한큐/한신 특급" },
+    { "from": "umeda", "to": "himeji", "fareJpy": 1520, "minutes": 63, "network": "jr", "note": "JR 신쾌속 직통" },
+
+    { "from": "tennoji", "to": "usj", "fareJpy": 210, "minutes": 22, "network": "jr" },
+    { "from": "tennoji", "to": "osaka-castle", "fareJpy": 190, "minutes": 14, "network": "osaka-metro", "altJrFareJpy": 170 },
+    { "from": "tennoji", "to": "kaiyukan", "fareJpy": 290, "minutes": 28, "network": "osaka-metro" },
+    { "from": "tennoji", "to": "shin-osaka", "fareJpy": 290, "minutes": 22, "network": "osaka-metro" },
+    { "from": "tennoji", "to": "rinku", "fareJpy": 920, "minutes": 44, "network": "jr" },
+    { "from": "tennoji", "to": "kyoto", "fareJpy": 990, "minutes": 48, "network": "jr" },
+    { "from": "tennoji", "to": "gion", "fareJpy": 720, "minutes": 62, "network": "private-kansai" },
+    { "from": "tennoji", "to": "arashiyama", "fareJpy": 720, "minutes": 68, "network": "private-kansai" },
+    { "from": "tennoji", "to": "nara", "fareJpy": 480, "minutes": 34, "network": "jr", "note": "JR 야마토지 쾌속 직통" },
+    { "from": "tennoji", "to": "kobe", "fareJpy": 660, "minutes": 52, "network": "jr" },
+    { "from": "tennoji", "to": "himeji", "fareJpy": 1690, "minutes": 82, "network": "jr" },
+
+    { "from": "kyoto", "to": "gion", "fareJpy": 230, "minutes": 15, "network": "kyoto-subway", "note": "교토시영버스/지하철 (레일웨이 패스 제외)" },
+    { "from": "kyoto", "to": "arashiyama", "fareJpy": 240, "minutes": 17, "network": "jr", "note": "JR 산인본선" },
+    { "from": "kyoto", "to": "nara", "fareJpy": 720, "minutes": 45, "network": "jr", "note": "JR 나라선 쾌속" },
+    { "from": "kyoto", "to": "kobe", "fareJpy": 1110, "minutes": 52, "network": "jr" },
+    { "from": "kyoto", "to": "himeji", "fareJpy": 2310, "minutes": 92, "network": "jr" },
+    { "from": "kyoto", "to": "usj", "fareJpy": 770, "minutes": 48, "network": "jr" },
+    { "from": "kyoto", "to": "osaka-castle", "fareJpy": 740, "minutes": 46, "network": "jr" },
+    { "from": "kyoto", "to": "kaiyukan", "fareJpy": 870, "minutes": 58, "network": "jr" },
+    { "from": "gion", "to": "arashiyama", "fareJpy": 240, "minutes": 25, "network": "private-kansai", "note": "한큐 가쓰라 환승" },
+    { "from": "gion", "to": "nara", "fareJpy": 760, "minutes": 55, "network": "private-kansai" },
+    { "from": "usj", "to": "kaiyukan", "fareJpy": 350, "minutes": 28, "network": "jr", "note": "JR 유메사키선+주오선 환승(주유패스 미포함)" },
+    { "from": "osaka-castle", "to": "kaiyukan", "fareJpy": 290, "minutes": 22, "network": "osaka-metro" },
+    { "from": "osaka-castle", "to": "gion", "fareJpy": 430, "minutes": 45, "network": "private-kansai", "note": "게이한 본선 직통" },
+    { "from": "shin-osaka", "to": "kyoto", "fareJpy": 580, "minutes": 24, "network": "jr", "note": "JR 교토선 신쾌속 직통" },
+    { "from": "gion", "to": "kobe", "fareJpy": 750, "minutes": 72, "network": "private-kansai", "note": "한큐 특급 환승" },
+    { "from": "rinku", "to": "kyoto", "fareJpy": 1780, "minutes": 96, "network": "jr", "note": "JR 간쿠쾌속+신쾌속" },
+    { "from": "kobe", "to": "himeji", "fareJpy": 990, "minutes": 38, "network": "jr" }
+  ],
+  "attractions": [
+    {
+      "id": "umeda-sky",
+      "nameKo": "우메다 스카이빌딩 공중정원",
+      "zoneId": "umeda",
+      "regularPriceJpy": 2000,
+      "includedInAmazingPass": true,
+      "note": "주유패스 소지 시 지정 시간대 무료 입장"
+    },
+    {
+      "id": "osaka-castle-tower",
+      "nameKo": "오사카성 천수각",
+      "zoneId": "osaka-castle",
+      "regularPriceJpy": 1200,
+      "includedInAmazingPass": true
+    },
+    {
+      "id": "dotonbori-cruise",
+      "nameKo": "톰보리 리버크루즈",
+      "zoneId": "namba",
+      "regularPriceJpy": 1500,
+      "includedInAmazingPass": true
+    },
+    {
+      "id": "tsutenkaku",
+      "nameKo": "츠텐카쿠 전망대",
+      "zoneId": "tennoji",
+      "regularPriceJpy": 1200,
+      "includedInAmazingPass": true
+    },
+    {
+      "id": "santamaria-cruise",
+      "nameKo": "산타마리아 데이크루즈",
+      "zoneId": "kaiyukan",
+      "regularPriceJpy": 1800,
+      "includedInAmazingPass": true
+    },
+    {
+      "id": "hep-five",
+      "nameKo": "HEP FIVE 대관람차",
+      "zoneId": "umeda",
+      "regularPriceJpy": 800,
+      "includedInAmazingPass": true
+    },
+    {
+      "id": "harukas-300",
+      "nameKo": "하루카스 300 전망대",
+      "zoneId": "tennoji",
+      "regularPriceJpy": 2000,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-harukas",
+      "note": "주유패스 무료 제외 · 사전 E-티켓 별도"
+    },
+    {
+      "id": "usj-1day",
+      "nameKo": "유니버설 스튜디오 재팬 (USJ) 1일권",
+      "zoneId": "usj",
+      "regularPriceJpy": 9400,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-usj",
+      "note": "시즌별 변동가 (평균 9,400엔 기준 · 모든 교통패스 입장 제외)"
+    }
+  ],
+  "passes": [
+    {
+      "id": "osaka-amazing-1d",
+      "nameKo": "오사카 주유패스 1일권 (모바일 QR)",
+      "shortName": "주유패스 1일권",
+      "priceJpy": 3500,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["osaka-metro", "private-osaka"],
+      "excludedNetworks": ["jr", "private-kansai", "airport-nankai", "airport-jr", "kyoto-subway"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": true,
+      "maxRegionScope": "osaka",
+      "affiliateRefId": "klook-osaka-amazing-1d",
+      "pros": ["오사카메트로 무제한", "우메다 공중정원·오사카성·크루즈 등 40+ 시설 무료"],
+      "caveat": "JR선(USJ 포함)·교토/나라 이동은 제외되며, 유료 관광지 2~3곳을 하루에 몰아야 본전입니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "osaka-amazing-2d",
+      "nameKo": "오사카 주유패스 2일권 (연속 2일 QR)",
+      "shortName": "주유패스 2일권",
+      "priceJpy": 5000,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["osaka-metro", "private-osaka"],
+      "excludedNetworks": ["jr", "private-kansai", "airport-nankai", "airport-jr", "kyoto-subway"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": true,
+      "maxRegionScope": "osaka",
+      "affiliateRefId": "klook-osaka-amazing-2d",
+      "pros": ["이틀 연속 오사카 시내 관광 집중 시 1일권 대비 2,000엔 절약"],
+      "caveat": "연속 2일 사용 필수이며, 교토/USJ 날을 끼우면 본전 회수가 어렵습니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "kansai-railway-2d",
+      "nameKo": "간사이 레일웨이 패스 라이트 2일권 (구 간사이 스루패스)",
+      "shortName": "레일웨이 패스 2일",
+      "priceJpy": 5200,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai"],
+      "excludedNetworks": ["jr", "kyoto-subway", "airport-jr"],
+      "coversAirportExpress": "nankai-local",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-kansai-railway-2d",
+      "pros": ["난카이·한큐·한신·게이한·긴테쓰·오사카메트로 2일 연속 무제한"],
+      "caveat": "JR선과 교토시영지하철은 제외되며, 장거리 2일 이상 이동해야 5,200엔 본전을 넘깁니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "kansai-railway-3d",
+      "nameKo": "간사이 레일웨이 패스 라이트 3일권",
+      "shortName": "레일웨이 패스 3일",
+      "priceJpy": 6500,
+      "validDays": 3,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai"],
+      "excludedNetworks": ["jr", "kyoto-subway", "airport-jr"],
+      "coversAirportExpress": "nankai-local",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-kansai-railway-3d",
+      "pros": ["공항(난카이 급행)+교토+나라+고베를 3일 연속 사철로 커버"],
+      "caveat": "JR선·라피트 특급권·교토시영지하철은 별도 결제 필요합니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-kansai-mini-3d",
+      "nameKo": "JR 간사이 미니패스 3일권",
+      "shortName": "JR 미니패스 3일",
+      "priceJpy": 3000,
+      "validDays": 3,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr", "airport-jr"],
+      "excludedNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai", "kyoto-subway"],
+      "excludedZones": ["himeji"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-jr-kansai-mini-3d",
+      "pros": ["3일 3,000엔 초가성비 — 공항 간쿠쾌속 + 우메다/교토/나라/고베/USJ JR 무제한"],
+      "caveat": "하루카 특급·신칸센·오사카메트로·히메지 구간은 제외됩니다 (JR 재래선·쾌속 전용).",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-kansai-area-1d",
+      "nameKo": "JR WEST QR 간사이 에어리어 패스 1일권 (하루카 포함)",
+      "shortName": "JR 에어리어 1일",
+      "priceJpy": 2700,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr", "airport-jr"],
+      "excludedNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai", "kyoto-subway"],
+      "coversAirportExpress": "haruka",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-jr-kansai-area",
+      "pros": ["간사이공항 하루카 특급 + 교토/히메지 당일 JR 신쾌속 완벽 커버"],
+      "caveat": "오사카메트로·사철은 별도 결제 필요합니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-kansai-area-2d",
+      "nameKo": "JR WEST QR 간사이 에어리어 패스 2일권 (하루카 포함)",
+      "shortName": "JR 에어리어 2일",
+      "priceJpy": 4700,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr", "airport-jr"],
+      "excludedNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai", "kyoto-subway"],
+      "coversAirportExpress": "haruka",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-jr-kansai-area",
+      "pros": ["하루카 + 교토·히메지·고베 2일 연속 JR 무제한"],
+      "caveat": "오사카메트로·사철은 별도 결제 필요합니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-kansai-area-3d",
+      "nameKo": "JR WEST QR 간사이 에어리어 패스 3일권 (하루카 포함)",
+      "shortName": "JR 에어리어 3일",
+      "priceJpy": 5500,
+      "validDays": 3,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr", "airport-jr"],
+      "excludedNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai", "kyoto-subway"],
+      "coversAirportExpress": "haruka",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-jr-kansai-area",
+      "pros": ["하루카 공항 이동 + 히메지/교토/고베/USJ 3일 JR 무제한"],
+      "caveat": "난바 숙소 위주라면 사철/메트로 비중이 높아 효율이 떨어집니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-kansai-area-4d",
+      "nameKo": "JR WEST QR 간사이 에어리어 패스 4일권 (하루카 포함)",
+      "shortName": "JR 에어리어 4일",
+      "priceJpy": 6700,
+      "validDays": 4,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr", "airport-jr"],
+      "excludedNetworks": ["osaka-metro", "private-osaka", "private-kansai", "airport-nankai", "kyoto-subway"],
+      "coversAirportExpress": "haruka",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kansai",
+      "affiliateRefId": "klook-jr-kansai-area",
+      "pros": ["하루카 왕복 + 히메지·교토·나라·고베 4일 풀커버"],
+      "caveat": "오사카메트로·사철은 별도 결제 필요합니다.",
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "presets": [
+    {
+      "id": "osaka-classic-4d",
+      "title": "3박4일 첫 오사카 정석",
+      "subtitle": "난바 숙소 · 도톤보리 · 교토 · USJ",
+      "days": 4,
+      "baseZoneId": "namba",
+      "airportMode": "rapit",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 난바·도톤보리", "spots": ["namba"], "attractions": ["dotonbori-cruise"] },
+        { "day": 2, "label": "교토 당일치기", "spots": ["gion", "arashiyama"], "attractions": [] },
+        { "day": 3, "label": "USJ 종일", "spots": ["usj"], "attractions": ["usj-1day"] },
+        { "day": 4, "label": "우메다 쇼핑 & 출국", "spots": ["umeda"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "osaka-sightseeing-4d",
+      "title": "3박4일 오사카 관광 풀코스",
+      "subtitle": "오사카성·공중정원·크루즈·교토",
+      "days": 4,
+      "baseZoneId": "namba",
+      "airportMode": "rapit",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 도톤보리·츠텐카쿠", "spots": ["tennoji"], "attractions": ["dotonbori-cruise", "tsutenkaku"] },
+        { "day": 2, "label": "오사카 시내 핵심 명소 집중", "spots": ["osaka-castle", "umeda", "kaiyukan"], "attractions": ["osaka-castle-tower", "umeda-sky", "santamaria-cruise", "hep-five"] },
+        { "day": 3, "label": "교토 기온·청수사", "spots": ["gion"], "attractions": [] },
+        { "day": 4, "label": "난바 쇼핑 & 출국", "spots": ["namba"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "kansai-wide-4d",
+      "title": "3박4일 오사카+교토+나라+고베",
+      "subtitle": "우메다 숙소 · 근교 3도시 정복",
+      "days": 4,
+      "baseZoneId": "umeda",
+      "airportMode": "haruka",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 우메다", "spots": ["umeda"], "attractions": [] },
+        { "day": 2, "label": "교토·아라시야마", "spots": ["kyoto", "arashiyama"], "attractions": [] },
+        { "day": 3, "label": "나라 사슴공원 & 난바", "spots": ["nara", "namba"], "attractions": [] },
+        { "day": 4, "label": "고베 반나절 & 출국", "spots": ["kobe"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "osaka-foodie-3d",
+      "title": "2박3일 오사카 먹방·쇼핑",
+      "subtitle": "난바 중심 · 린쿠아울렛",
+      "days": 3,
+      "baseZoneId": "namba",
+      "airportMode": "rapit",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 도톤보리", "spots": ["namba"], "attractions": [] },
+        { "day": 2, "label": "우메다·오사카성·신세카이", "spots": ["osaka-castle", "umeda", "tennoji"], "attractions": [] },
+        { "day": 3, "label": "린쿠아울렛 & 출국", "spots": ["rinku"], "attractions": [] }
+      ]
+    }
+  ]
+}

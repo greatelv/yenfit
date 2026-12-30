@@ -1,0 +1,453 @@
+{
+  "cityId": "fukuoka",
+  "cityNameKo": "후쿠오카·북규슈",
+  "lastVerifiedAt": "2026-12-30",
+  "expressFares": {
+    "subwayAirportToHakataJpy": 260,
+    "subwayAirportToNakasuJpy": 260,
+    "subwayAirportToTenjinJpy": 260,
+    "airportIntBusToHakataCashJpy": 400,
+    "airportIntBusToHakataIcJpy": 380,
+    "airportIntBusToTenjinCashJpy": 500,
+    "airportIntBusToTenjinIcJpy": 480,
+    "subwayOneDayPassJpy": 640,
+    "dazaifuNishitetsuOneWayJpy": 420,
+    "dazaifuTabitoBusOneWayJpy": 700,
+    "dazaifuYanagawaDigitalJpy": 3620,
+    "dazaifuYanagawaPaperJpy": 3730,
+    "yufuinNoMoriOneWayJpy": 6130,
+    "yufuinHighwayBusOneWayJpy": 3250,
+    "beppuSonicReservedOneWayJpy": 6910,
+    "beppuSonicNonReservedOneWayJpy": 6380,
+    "beppuHighwayBusOneWayJpy": 3250,
+    "kumamotoShinkansenReservedOneWayJpy": 5840,
+    "kumamotoShinkansenNonReservedOneWayJpy": 5310,
+    "kumamotoHighwayBusOneWayJpy": 2500,
+    "nagasakiKamomeReservedOneWayJpy": 6490,
+    "nagasakiHighwayBusOneWayJpy": 2900,
+    "mojikoJrLocalOneWayJpy": 1730,
+    "mojikoJrSonicOneWayJpy": 2860,
+    "jrNorthKyushu3dOfficialJpy": 14000,
+    "jrNorthKyushu3dAgencyJpy": 15000,
+    "jrNorthKyushu5dOfficialJpy": 16000,
+    "jrNorthKyushu5dAgencyJpy": 17000,
+    "jrPassOnlineSeatFeeResortJpy": 1500,
+    "jrPassOnlineSeatFeeRegularJpy": 1000
+  },
+  "zones": [
+    {
+      "id": "fuk",
+      "nameKo": "후쿠오카 공항 (FUK)",
+      "nameShort": "후쿠오카공항",
+      "region": "airport",
+      "description": "하카타 5분·텐진 11분 도심 초근접 공항 (국내선 지하철 공항선 직결 / 국제선 무료셔틀·직행버스)",
+      "primaryNetwork": "fukuoka-subway"
+    },
+    {
+      "id": "hakata",
+      "nameKo": "하카타역·기온",
+      "nameShort": "하카타",
+      "region": "fukuoka",
+      "description": "공항 5분 · 규슈 신칸센·JR 특급·고속버스 터미널이 모인 북규슈 교통 1번지",
+      "primaryNetwork": "fukuoka-subway",
+      "popular": true
+    },
+    {
+      "id": "tenjin",
+      "nameKo": "텐진·다이묘",
+      "nameShort": "텐진",
+      "region": "fukuoka",
+      "description": "공항 11분 · 백화점·24시간 돈키호테·다이묘 쇼핑 중심 & 다자이후 니시테쓰 출발역",
+      "primaryNetwork": "fukuoka-subway",
+      "popular": true
+    },
+    {
+      "id": "nakasu",
+      "nameKo": "나카스·캐널시티",
+      "nameShort": "나카스·캐널시티",
+      "region": "fukuoka",
+      "description": "하카타·텐진 정중앙 · 나카스 포장마차(야타이)·24시간 돈키호테·캐널시티 도보권",
+      "primaryNetwork": "fukuoka-subway",
+      "popular": true
+    },
+    {
+      "id": "momochi",
+      "nameKo": "모모치 해변·후쿠오카타워",
+      "nameShort": "모모치·타워",
+      "region": "fukuoka",
+      "description": "후쿠오카타워·PayPay돔·팀랩 포레스트 (니시테쓰 버스 직행 260엔 / 지하철 니시진역 도보 18분)",
+      "primaryNetwork": "kyushu-bus",
+      "popular": true
+    },
+    {
+      "id": "ohori",
+      "nameKo": "오호리 공원·후쿠오카성",
+      "nameShort": "오호리공원",
+      "region": "fukuoka",
+      "description": "도심 호수 산책·후쿠오카성터·미술관 (지하철 공항선 직결 · 텐진 4분)",
+      "primaryNetwork": "fukuoka-subway",
+      "popular": true
+    },
+    {
+      "id": "lalaport",
+      "nameKo": "라라포트 후쿠오카 (실물 건담)",
+      "nameShort": "라라포트 건담",
+      "region": "fukuoka",
+      "description": "실물 크기 뉴건담·대형 쇼핑몰 (JR 가고시마본선 다케시타역 1정거장 200엔 / 하카타 직행버스 260엔)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "dazaifu",
+      "nameKo": "다자이후 텐만구",
+      "nameShort": "다자이후",
+      "region": "dazaifu",
+      "description": "학문의 신사·스타벅스 컨셉스토어·우메가에모치 (니시테쓰 텐진 420엔 / 하카타·공항 직행버스 다비토 700엔)",
+      "primaryNetwork": "private-kyushu",
+      "popular": true
+    },
+    {
+      "id": "itoshima",
+      "nameKo": "이토시마 (후타미가우라)",
+      "nameShort": "이토시마",
+      "region": "itoshima",
+      "description": "하얀 도리이·부부바위·오션뷰 카페거리 (쇼와버스 웨스트코스트 라이너 직행 1,150엔)",
+      "primaryNetwork": "kyushu-bus",
+      "popular": true
+    },
+    {
+      "id": "yufuin",
+      "nameKo": "유후인 온천·긴린코",
+      "nameShort": "유후인",
+      "region": "oita",
+      "description": "유노츠보 거리·긴린코 호수·천연 노천온천 료칸 (JR 유후인노모리 6,130엔 / 고속버스 3,250엔)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "beppu",
+      "nameKo": "벳푸 지옥온천",
+      "nameShort": "벳푸",
+      "region": "oita",
+      "description": "7대 지옥온천 순례·모래찜질 (JR 특급 소닉 지정석 6,910엔 / 고속버스 3,250엔 / 유후인 버스 55분)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "kumamoto",
+      "nameKo": "구마모토성·사쿠라마치",
+      "nameShort": "구마모토",
+      "region": "kumamoto",
+      "description": "일본 3대 명성 구마모토성·쿠마몬 (규슈 신칸센 38분·5,840엔 / 고속버스 히노쿠니고 2,500엔)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "nagasaki",
+      "nameKo": "나가사키 (글로버가든·이나사야마)",
+      "nameShort": "나가사키",
+      "region": "nagasaki",
+      "description": "세계 3대 야경 이나사야마·짬뽕·카스테라 (니시규슈 신칸센 90분·6,490엔 / 고속버스 규슈고 2,900엔)",
+      "primaryNetwork": "jr",
+      "popular": true
+    },
+    {
+      "id": "mojiko",
+      "nameKo": "모지코 레트로·고쿠라",
+      "nameShort": "모지코·고쿠라",
+      "region": "kitakyushu",
+      "description": "근대 항구마을·야키카레·간몬해협 (JR 특급+재래선 2,860엔 / 쾌속 1,730엔 · 산요 신칸센 패스 제외 주의)",
+      "primaryNetwork": "jr",
+      "popular": true
+    }
+  ],
+  "fareEdges": [
+    { "from": "fuk", "to": "hakata", "fareJpy": 260, "minutes": 5, "network": "fukuoka-subway", "altBusFareJpy": 380, "note": "지하철 공항선 5분·260엔 (국제선→국내선 무료셔틀 약 10~15분 / 국제선 직행 니시테쓰 버스 IC 380엔·현금 400엔·18분)" },
+    { "from": "fuk", "to": "nakasu", "fareJpy": 260, "minutes": 9, "network": "fukuoka-subway", "note": "지하철 공항선 나카스카와바타역 직통 9분 (260엔)" },
+    { "from": "fuk", "to": "tenjin", "fareJpy": 260, "minutes": 11, "network": "fukuoka-subway", "altBusFareJpy": 480, "note": "지하철 공항선 텐진역 직통 11분·260엔 (국제선 직행 특급버스 IC 480엔·현금 500엔·35분)" },
+    { "from": "fuk", "to": "ohori", "fareJpy": 300, "minutes": 14, "network": "fukuoka-subway", "note": "지하철 공항선 오호리공원역 직통 14분" },
+    { "from": "fuk", "to": "momochi", "fareJpy": 520, "minutes": 32, "network": "kyushu-bus", "note": "하카타역 환승 니시테쓰 버스 306번 기준 (지하철 니시진역 300엔+도보 18분)" },
+    { "from": "fuk", "to": "lalaport", "fareJpy": 460, "minutes": 20, "network": "jr", "altBusFareJpy": 400, "note": "지하철 하카타(260엔)+JR 다케시타(200엔) / 국제선 직행버스 일부 운행" },
+    { "from": "fuk", "to": "dazaifu", "fareJpy": 700, "minutes": 25, "network": "kyushu-bus", "note": "국제선 터미널 다자이후 라이너 '다비토' 직행 (2026.04 개정 700엔 · 산큐패스 커버)" },
+    { "from": "fuk", "to": "yufuin", "fareJpy": 3250, "minutes": 100, "network": "kyushu-bus", "note": "국제선 터미널 10번 승강장 '유후인고' 고속버스 직행 (3,250엔 · 사전예약 필수 · 산큐패스 커버)" },
+    { "from": "fuk", "to": "beppu", "fareJpy": 3250, "minutes": 150, "network": "kyushu-bus", "note": "국제선 터미널 '도요노쿠니고' 고속버스 직행 (3,250엔 · 사전예약 필수 · 산큐패스 커버)" },
+
+    { "from": "hakata", "to": "nakasu", "fareJpy": 210, "minutes": 3, "network": "fukuoka-subway", "altBusFareJpy": 150, "note": "지하철 공항선 2정거장 3분 (니시테쓰 도심 150엔 버스 이용 가능)" },
+    { "from": "hakata", "to": "tenjin", "fareJpy": 210, "minutes": 5, "network": "fukuoka-subway", "altBusFareJpy": 150, "note": "지하철 공항선 3정거장 5분 (니시테쓰 도심 150엔 버스 이용 가능)" },
+    { "from": "hakata", "to": "ohori", "fareJpy": 260, "minutes": 9, "network": "fukuoka-subway", "note": "지하철 공항선 직통 9분" },
+    { "from": "hakata", "to": "momochi", "fareJpy": 260, "minutes": 25, "network": "kyushu-bus", "note": "하카타 버스터미널 6번 승강장 306번 직행 260엔 (지하철 니시진역 300엔+도보 18분)" },
+    { "from": "hakata", "to": "lalaport", "fareJpy": 200, "minutes": 12, "network": "jr", "altBusFareJpy": 260, "note": "2025.04 개정 JR 가고시마본선 다케시타역 1정거장 200엔+도보 9분 / 하카타 직행버스 260엔·20분" },
+    { "from": "hakata", "to": "dazaifu", "fareJpy": 700, "minutes": 40, "network": "kyushu-bus", "note": "하카타 버스터미널 다자이후 라이너 '다비토' 직행 (2026.04 개정 700엔 / 텐진 환승 니시테쓰 전철 630엔)" },
+    { "from": "hakata", "to": "itoshima", "fareJpy": 1150, "minutes": 65, "network": "kyushu-bus", "note": "쇼와버스 웨스트코스트 라이너 후타미가우라 직행 1,150엔 (지하철+JR 지쿠젠마에바루+커뮤니티버스 약 880엔)" },
+    { "from": "hakata", "to": "yufuin", "fareJpy": 6130, "minutes": 135, "network": "jr", "altBusFareJpy": 3250, "note": "2025.04 개정 JR 특급 유후인노모리/유후 지정석 6,130엔 · 고속버스 유후인고 3,250엔(120분)" },
+    { "from": "hakata", "to": "beppu", "fareJpy": 6910, "minutes": 115, "network": "jr", "altBusFareJpy": 3250, "note": "2025.04 개정 JR 특급 소닉 지정석 6,910엔(자유석 6,380엔) · 고속버스 도요노쿠니고 3,250엔(155분)" },
+    { "from": "hakata", "to": "kumamoto", "fareJpy": 5840, "minutes": 38, "network": "jr", "altBusFareJpy": 2500, "note": "2025.04 개정 규슈 신칸센 지정석 5,840엔(자유석 5,310엔) · 고속버스 히노쿠니고 2,500엔(125분)" },
+    { "from": "hakata", "to": "nagasaki", "fareJpy": 6490, "minutes": 90, "network": "jr", "altBusFareJpy": 2900, "note": "2025.04 개정 릴레이카모메+니시규슈 신칸센 지정석 6,490엔 · 고속버스 규슈고 2,900엔(150분)" },
+    { "from": "hakata", "to": "mojiko", "fareJpy": 2860, "minutes": 68, "network": "jr", "altBusFareJpy": 1550, "note": "2025.04 개정 JR 특급 소닉·키라메키+고쿠라 환승 2,860엔(보통/쾌속 1,730엔·85분 · 산요 신칸센 JR규슈패스 제외)" },
+
+    { "from": "tenjin", "to": "nakasu", "fareJpy": 210, "minutes": 2, "network": "fukuoka-subway", "altBusFareJpy": 150, "note": "지하철 1정거장 2분 (도보 8~10분 산책 가능)" },
+    { "from": "tenjin", "to": "ohori", "fareJpy": 210, "minutes": 4, "network": "fukuoka-subway", "note": "지하철 공항선 2정거장 직통 4분" },
+    { "from": "tenjin", "to": "momochi", "fareJpy": 260, "minutes": 20, "network": "kyushu-bus", "note": "니시테쓰 버스 302·W1 후쿠오카타워 직행 260엔" },
+    { "from": "tenjin", "to": "lalaport", "fareJpy": 260, "minutes": 25, "network": "kyushu-bus", "altJrFareJpy": 410, "note": "니시테쓰 직행버스 260엔 / 하카타 환승 JR 다케시타 410엔" },
+    { "from": "tenjin", "to": "dazaifu", "fareJpy": 420, "minutes": 30, "network": "private-kyushu", "note": "니시테쓰 후쿠오카(텐진)역→후쓰카이치 환승→다자이후역 420엔 (지하철·JR·산큐패스 제외)" },
+    { "from": "tenjin", "to": "itoshima", "fareJpy": 1150, "minutes": 55, "network": "kyushu-bus", "note": "텐진 쇼와버스 웨스트코스트 라이너 후타미가우라 직행 1,150엔" },
+    { "from": "tenjin", "to": "yufuin", "fareJpy": 3250, "minutes": 140, "network": "kyushu-bus", "altJrFareJpy": 6340, "note": "니시테쓰 텐진 고속버스터미널 유후인고 직행 3,250엔 / 하카타 환승 JR 6,340엔" },
+    { "from": "tenjin", "to": "beppu", "fareJpy": 3250, "minutes": 165, "network": "kyushu-bus", "altJrFareJpy": 7120, "note": "텐진 고속버스터미널 도요노쿠니고 직행 3,250엔 / 하카타 환승 JR 소닉 7,120엔" },
+    { "from": "tenjin", "to": "kumamoto", "fareJpy": 2500, "minutes": 120, "network": "kyushu-bus", "altJrFareJpy": 6050, "note": "텐진 고속버스터미널 히노쿠니고 직행 2,500엔 / 하카타 환승 신칸센 6,050엔" },
+    { "from": "tenjin", "to": "nagasaki", "fareJpy": 2900, "minutes": 145, "network": "kyushu-bus", "altJrFareJpy": 6700, "note": "텐진 고속버스터미널 규슈고 직행 2,900엔 / 하카타 환승 신칸센 6,700엔" },
+    { "from": "tenjin", "to": "mojiko", "fareJpy": 1550, "minutes": 110, "network": "kyushu-bus", "altJrFareJpy": 3070, "note": "텐진→고쿠라 고속버스+시내 환승 / 하카타 환승 JR 특급 3,070엔" },
+
+    { "from": "nakasu", "to": "ohori", "fareJpy": 260, "minutes": 6, "network": "fukuoka-subway", "note": "지하철 공항선 3정거장 직통 6분" },
+    { "from": "nakasu", "to": "momochi", "fareJpy": 260, "minutes": 23, "network": "kyushu-bus", "note": "니시테쓰 버스 직행 260엔" },
+    { "from": "nakasu", "to": "lalaport", "fareJpy": 260, "minutes": 22, "network": "kyushu-bus", "altJrFareJpy": 410, "note": "캐널시티 인근 버스 직행 260엔 / 하카타 환승 JR 410엔" },
+    { "from": "nakasu", "to": "dazaifu", "fareJpy": 630, "minutes": 35, "network": "private-kyushu", "note": "텐진 도보·지하철 연계 니시테쓰 전철 420엔 합산 기준" },
+    { "from": "nakasu", "to": "itoshima", "fareJpy": 1150, "minutes": 60, "network": "kyushu-bus", "note": "텐진 도보 이동 후 웨스트코스트 라이너 탑승" },
+    { "from": "nakasu", "to": "yufuin", "fareJpy": 6340, "minutes": 145, "network": "jr", "altBusFareJpy": 3250, "note": "하카타역 환승 JR 유후인노모리 / 텐진 고속버스 3,250엔" },
+    { "from": "nakasu", "to": "beppu", "fareJpy": 7120, "minutes": 125, "network": "jr", "altBusFareJpy": 3250, "note": "하카타역 환승 JR 소닉 / 텐진 고속버스 3,250엔" },
+    { "from": "nakasu", "to": "kumamoto", "fareJpy": 6050, "minutes": 48, "network": "jr", "altBusFareJpy": 2500, "note": "하카타역 환승 규슈 신칸센 / 텐진 고속버스 2,500엔" },
+    { "from": "nakasu", "to": "nagasaki", "fareJpy": 6700, "minutes": 100, "network": "jr", "altBusFareJpy": 2900, "note": "하카타역 환승 니시규슈 신칸센 / 텐진 고속버스 2,900엔" },
+    { "from": "nakasu", "to": "mojiko", "fareJpy": 3070, "minutes": 78, "network": "jr", "note": "하카타역 환승 JR 특급 소닉·키라메키" },
+
+    { "from": "ohori", "to": "momochi", "fareJpy": 210, "minutes": 12, "network": "kyushu-bus", "note": "니시테쓰 버스 직행 12분 / 지하철 니시진 210엔" },
+    { "from": "lalaport", "to": "dazaifu", "fareJpy": 420, "minutes": 30, "network": "private-kyushu", "note": "니시테쓰 오하시역 경유 다자이후선 환승" },
+    { "from": "yufuin", "to": "beppu", "fareJpy": 1100, "minutes": 55, "network": "kyushu-bus", "altJrFareJpy": 1940, "note": "가메노이 버스 36번 직행 55분·1,100엔(산큐패스 포함) / JR 오이타 환승 75분·약 1,940엔" },
+    { "from": "yufuin", "to": "kumamoto", "fareJpy": 4950, "minutes": 195, "network": "kyushu-bus", "altJrFareJpy": 6400, "note": "규슈 횡단버스 아소 경유(산큐패스 포함) / JR 규다이·호히본선 환승" },
+    { "from": "beppu", "to": "kumamoto", "fareJpy": 5600, "minutes": 240, "network": "kyushu-bus", "altJrFareJpy": 6800, "note": "규슈 횡단버스 또는 JR 규슈횡단특급 아소 경유" },
+    { "from": "beppu", "to": "mojiko", "fareJpy": 4400, "minutes": 95, "network": "jr", "note": "JR 특급 소닉 고쿠라 환승 → 모지코역" },
+    { "from": "kumamoto", "to": "nagasaki", "fareJpy": 7900, "minutes": 125, "network": "jr", "altBusFareJpy": 3900, "note": "규슈 신칸센 신토스 환승+니시규슈 신칸센 / 고속버스 린도고 약 3,900엔" }
+  ],
+  "attractions": [
+    {
+      "id": "fukuoka-tower",
+      "nameKo": "후쿠오카 타워 전망대 (123m)",
+      "zoneId": "momochi",
+      "regularPriceJpy": 1000,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-fukuoka-tower",
+      "note": "2026 성인 정가 1,000엔 (해질녘 일몰·야경 인기 · 모모치 해변 도보 2분)"
+    },
+    {
+      "id": "teamlab-fukuoka",
+      "nameKo": "팀랩 포레스트 후쿠오카 (BOSS E・ZO)",
+      "zoneId": "momochi",
+      "regularPriceJpy": 2400,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-teamlab-fukuoka",
+      "note": "레귤러 2,400엔 / 피크 2,700엔 변동가 (PayPay돔 옆 BOSS E・ZO FUKUOKA 5층)"
+    },
+    {
+      "id": "beppu-hells",
+      "nameKo": "벳푸 지옥온천 순례 7곳 공통권",
+      "zoneId": "beppu",
+      "regularPriceJpy": 2400,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-beppu-hells",
+      "note": "7대 지옥 공통관람권 정가 2,400엔 (구입일+익일 2일간 유효 · 온라인 사전 구매 시 소폭 할인)"
+    },
+    {
+      "id": "kumamoto-castle",
+      "nameKo": "구마모토성 천수각 입장권",
+      "zoneId": "kumamoto",
+      "regularPriceJpy": 800,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-kumamoto-castle",
+      "note": "성인 800엔 (09:00~17:00, 최종입장 16:00 · 구마모토역 노면전차 17분)"
+    },
+    {
+      "id": "yanagawa-boat",
+      "nameKo": "야나가와 뱃놀이 (가와쿠다리)",
+      "zoneId": "dazaifu",
+      "regularPriceJpy": 2200,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-dazaifu-yanagawa",
+      "note": "단품 2,200엔 · 니시테쓰 다자이후·야나가와 관광 티켓(디지털 3,620엔) 이용 시 전철 왕복 포함 절약"
+    },
+    {
+      "id": "yufuin-daytour",
+      "nameKo": "후쿠오카 출발 유후인·벳푸·다자이후 1일 버스투어",
+      "zoneId": "yufuin",
+      "regularPriceJpy": 7500,
+      "includedInAmazingPass": false,
+      "affiliateRefId": "klook-yufuin-daytour",
+      "note": "하카타 출발 한국어 가이드 일일 버스투어 평균 7,000~8,500엔 (유후인 당일치기 시 패스보다 저렴·편리)"
+    }
+  ],
+  "passes": [
+    {
+      "id": "fukuoka-subway-1d",
+      "nameKo": "후쿠오카 시영지하철 1일 승차권",
+      "shortName": "지하철 1일권",
+      "priceJpy": 640,
+      "validDays": 1,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["fukuoka-subway"],
+      "excludedNetworks": ["jr", "private-kyushu", "kyushu-bus"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "fukuoka",
+      "affiliateRefId": "klook-fukuoka-subway-1d",
+      "pros": [
+        "후쿠오카공항(국내선)·하카타·나카스·텐진·오호리공원 등 시영지하철 3노선 1일 무제한 (640엔)",
+        "하루 3회 이상(공항 260엔+시내 210엔×2=680엔) 탑승 시 즉시 본전 · 비자/마스터 컨택리스 태그도 1일 640엔 자동 상한 적용"
+      ],
+      "caveat": "시영지하철 전용입니다. 니시테쓰 전철(다자이후)·JR선(라라포트·유후인)·니시테쓰 버스(후쿠오카타워 직행)는 제외됩니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-north-kyushu-3d",
+      "nameKo": "JR 북규슈 레일패스 3일권 (2025.04 개정가)",
+      "shortName": "JR 북규슈 3일",
+      "priceJpy": 15000,
+      "validDays": 3,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr"],
+      "excludedNetworks": ["fukuoka-subway", "private-kyushu", "kyushu-bus"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kyushu",
+      "affiliateRefId": "klook-jr-north-kyushu-3d",
+      "pros": [
+        "규슈 신칸센(하카타↔구마모토)·니시규슈 신칸센(나가사키)·특급 유후인노모리/소닉 3일 연속 무제한 (지정석 무료 6회)",
+        "유후인 왕복(12,260엔)+구마모토 왕복(11,680엔)=23,940엔 대비 최소 8,940엔 절약 (JR 공식 온라인 구매 시 14,000엔)"
+      ],
+      "caveat": "2025.04부로 12,000엔→15,000엔(공식 온라인 14,000엔) 인상. 산요 신칸센(하카타↔고쿠라, JR 서일본)·후쿠오카 지하철·니시테쓰·버스는 제외! 유후인노모리 해외 사전 온라인 좌석 지정 시 편도 1,500엔 별도 수수료 발생.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "jr-north-kyushu-5d",
+      "nameKo": "JR 북규슈 레일패스 5일권 (2025.04 개정가)",
+      "shortName": "JR 북규슈 5일",
+      "priceJpy": 17000,
+      "validDays": 5,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["jr"],
+      "excludedNetworks": ["fukuoka-subway", "private-kyushu", "kyushu-bus"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kyushu",
+      "affiliateRefId": "klook-jr-north-kyushu-5d",
+      "pros": [
+        "3일권 대비 단 2,000엔 추가(공식 온라인 16,000엔 / 해외 대행사 17,000엔)로 북규슈 전역 JR 5일 연속 무제한",
+        "유후인·벳푸·구마모토·나가사키·모지코 중 3곳 이상 방문하는 4박5일+ 여유 일정에 압도적 가성비"
+      ],
+      "caveat": "지정석 무료 횟수는 3일권과 동일하게 최대 6회입니다. 산요 신칸센(하카타↔고쿠라)·후쿠오카 지하철·다자이후(니시테쓰)·버스는 제외됩니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "sunq-north-2d",
+      "nameKo": "산큐패스 북규슈+시모노세키 2일권 (모바일 전용)",
+      "shortName": "산큐패스 북규슈 2일",
+      "priceJpy": 8000,
+      "validDays": 2,
+      "mustBeConsecutive": false,
+      "coveredNetworks": ["kyushu-bus"],
+      "excludedNetworks": ["fukuoka-subway", "jr", "private-kyushu"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kyushu",
+      "affiliateRefId": "klook-sunq-north-2d",
+      "pros": [
+        "모바일 디지털 전용 8,000엔 · 개시 후 3일 중 원하는 비연속 2일 자유 선택 가능",
+        "유후인·벳푸 고속버스(왕복 6,500엔)+유후인↔벳푸 가메노이 버스(1,100엔)+공항/다자이후/시내버스까지 완벽 커버"
+      ],
+      "caveat": "2024.10 개정 8,000엔. 후쿠오카 지하철·JR 열차·니시테쓰 전철은 이용 불가하며, 유후인·벳푸·나가사키 고속버스는 사전 좌석 예약이 필수입니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "sunq-north-3d",
+      "nameKo": "산큐패스 북규슈+시모노세키 3일권 (모바일 디지털)",
+      "shortName": "산큐패스 북규슈 3일",
+      "priceJpy": 10000,
+      "validDays": 3,
+      "mustBeConsecutive": false,
+      "coveredNetworks": ["kyushu-bus"],
+      "excludedNetworks": ["fukuoka-subway", "jr", "private-kyushu"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "kyushu",
+      "affiliateRefId": "klook-sunq-north-3d",
+      "pros": [
+        "모바일 디지털 10,000엔(개시 후 5일 중 비연속 3일 선택) — 지류권(12,000엔·연속 3일)보다 2,000엔 저렴하고 유연",
+        "후쿠오카공항 국제선 직행 고속버스(유후인/벳푸)+다자이후 다비토(700엔)+이토시마·시내버스·간몬 페리까지 올인원"
+      ],
+      "caveat": "후쿠오카 시영지하철·JR 전 노선·니시테쓰 전철은 제외됩니다. 구마모토·나가사키 등 장거리 구간은 신칸센 대비 편도 1~1.5시간 더 소요됩니다.",
+      "lastVerifiedAt": "2026-12-30"
+    },
+    {
+      "id": "dazaifu-yanagawa-2d",
+      "nameKo": "니시테쓰 다자이후·야나가와 관광 티켓 (디지털 2일)",
+      "shortName": "다자이후·야나가와 티켓",
+      "priceJpy": 3620,
+      "validDays": 2,
+      "mustBeConsecutive": true,
+      "coveredNetworks": ["private-kyushu"],
+      "excludedNetworks": ["fukuoka-subway", "jr", "kyushu-bus"],
+      "coversAirportExpress": "none",
+      "includesAmazingAttractions": false,
+      "maxRegionScope": "fukuoka",
+      "affiliateRefId": "klook-dazaifu-yanagawa",
+      "pros": [
+        "텐진↔다자이후·야나가와 니시테쓰 전철 왕복(약 2,340엔)+야나가와 뱃놀이(2,200엔)를 디지털 3,620엔(지류 3,730엔)에 묶어 900엔+ 절약",
+        "유효기간 2일 연속 제공으로 다자이후와 야나가와를 이틀에 나눠 여유롭게 방문 가능"
+      ],
+      "caveat": "야나가와 뱃놀이 없이 다자이후만 다녀온다면 텐진↔다자이후 일반 왕복(840엔)이 압도적으로 저렴합니다. 지하철·JR 제외.",
+      "lastVerifiedAt": "2026-12-30"
+    }
+  ],
+  "presets": [
+    {
+      "id": "fukuoka-foodie-shopping-3d",
+      "title": "2박3일 첫 후쿠오카 먹방·쇼핑",
+      "subtitle": "텐진 숙소 · 캐널시티 · 모모치해변 · 라라포트 건담",
+      "days": 3,
+      "baseZoneId": "tenjin",
+      "airportMode": "subway",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 텐진·나카스 야타이", "spots": ["nakasu"], "attractions": [] },
+        { "day": 2, "label": "오호리공원·모모치해변·타워·팀랩", "spots": ["ohori", "momochi"], "attractions": ["fukuoka-tower", "teamlab-fukuoka"] },
+        { "day": 3, "label": "라라포트 건담·하카타 쇼핑 & 출국", "spots": ["lalaport", "hakata"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "fukuoka-yufuin-dazaifu-4d",
+      "title": "3박4일 후쿠오카+유후인+다자이후",
+      "subtitle": "하카타 숙소 · 다자이후 · 유후인 온천 · 시내 핵심",
+      "days": 4,
+      "baseZoneId": "hakata",
+      "airportMode": "subway",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 나카스·텐진 먹방", "spots": ["nakasu", "tenjin"], "attractions": [] },
+        { "day": 2, "label": "다자이후 텐만구 & 후쿠오카타워 야경", "spots": ["dazaifu", "momochi"], "attractions": ["fukuoka-tower"] },
+        { "day": 3, "label": "유후인 온천·긴린코 호수", "spots": ["yufuin"], "attractions": [] },
+        { "day": 4, "label": "라라포트 건담 쇼핑 & 출국", "spots": ["lalaport"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "north-kyushu-jr-full-4d",
+      "title": "3박4일 북규슈 JR 풀코스",
+      "subtitle": "하카타 숙소 · 유후인·벳푸·구마모토 신칸센·특급 정복",
+      "days": 4,
+      "baseZoneId": "hakata",
+      "airportMode": "subway",
+      "dayPlans": [
+        { "day": 1, "label": "도착 & 하카타·텐진 미식", "spots": ["tenjin", "nakasu"], "attractions": [] },
+        { "day": 2, "label": "유후인노모리 → 유후인 → 벳푸 지옥온천", "spots": ["yufuin", "beppu"], "attractions": ["beppu-hells"] },
+        { "day": 3, "label": "규슈 신칸센 구마모토성 당일치기", "spots": ["kumamoto"], "attractions": ["kumamoto-castle"] },
+        { "day": 4, "label": "모지코 레트로 반나절 & 출국", "spots": ["mojiko"], "attractions": [] }
+      ]
+    },
+    {
+      "id": "fukuoka-parents-onsen-3d",
+      "title": "2박3일 효도 온천·유후인",
+      "subtitle": "하카타+유후인 료칸 · 공항 직행버스 · 벳푸 지옥온천",
+      "days": 3,
+      "baseZoneId": "hakata",
+      "airportMode": "int-bus",
+      "dayPlans": [
+        { "day": 1, "label": "공항 직행버스 → 유후인 료칸 온천", "spots": ["yufuin"], "attractions": [] },
+        { "day": 2, "label": "벳푸 지옥온천 순례 & 하카타 복귀", "spots": ["yufuin", "beppu"], "attractions": ["beppu-hells"] },
+        { "day": 3, "label": "오호리공원 산책·하카타 쇼핑 & 출국", "spots": ["ohori"], "attractions": [] }
+      ]
+    }
+  ]
+}
